@@ -1,5 +1,11 @@
 
 # Créer une clé USB multiboot avec Ventoy
+![Ventoy](https://img.shields.io/badge/Ventoy-Multiboot-blue)  
+![OS](https://img.shields.io/badge/OS-Linux-yellow)  
+![Shell](https://img.shields.io/badge/Shell-Bash-green)  
+![Language](https://img.shields.io/badge/Language-French-blue)
+![Project](https://img.shields.io/badge/Project-Personal-purple)  
+![Status](https://img.shields.io/badge/Status-In_development-orange)  
 
 ## Objectif et prérequis
 
@@ -301,3 +307,9 @@ L'objectif à terme est de disposer d'une boîte à outils informatique portable
 [Memtester86+ GRUB 9.10](https://www.memtest.org/download/v9.00/mt86plus_9.00_x86_64.iso.zip)  
 [OPNsense 26.7 DVD](https://pkg.opnsense.org/releases/mirror/OPNsense-26.7-dvd-amd64.iso.bz2)  
 [Netboot.xyz Rolling](https://boot.netboot.xyz/ipxe/netboot.xyz.iso)  
+
+# À propos du projet
+
+Ce dépôt constitue un projet personnel destiné à documenter et à présenter mes travaux en administration système, en automatisation et en informatique.  
+
+La documentation est librement consultable et téléchargeable à des fins personnelles. Le projet est maintenu exclusivement par son auteur et n'est pas ouvert aux contribution externes.  
