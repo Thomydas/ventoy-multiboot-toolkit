@@ -4,7 +4,7 @@
 ![OS](https://img.shields.io/badge/OS-Linux-yellow)
 ![Shell](https://img.shields.io/badge/Shell-Bash-green)
 ![Language](https://img.shields.io/badge/Language-French-blue)
-[Project](https://img.shields.io/badge/Project-Personal-purple)  
+![Project](https://img.shields.io/badge/Project-Personal-purple)
 ![Status](https://img.shields.io/badge/Status-In_development-orange)
 
 ## Objectif et prérequis
